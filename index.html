@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="PF Multiforce Group — Comércio e Prestação de Serviços. Soluções comerciais e serviços com profissionalismo e confiança.">
+<meta name="theme-color" content="#101010">
+<title>PF Multiforce Group | Comércio e Prestação de Serviços</title>
+<style>
+:root{--bg:#0c0c0d;--panel:#151516;--gold:#c9a45c;--gold2:#e6cb8e;--text:#f5f2eb;--muted:#aaa69e;--line:#302b22}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(12,12,13,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:1.5px}.mark{width:42px;height:42px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-size:18px;font-weight:900}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:2px;font-weight:500}
+nav{display:flex;gap:25px;font-size:13px;color:#ddd}nav a:hover{color:var(--gold2)}.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 11px}
+.hero{min-height:590px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 45%,rgba(201,164,92,.13),transparent 42%),linear-gradient(110deg,#0c0c0d 45%,#171511)}
+.hero:after{content:"PF";position:absolute;right:5%;top:8%;font-size:clamp(180px,34vw,430px);font-weight:900;color:rgba(201,164,92,.045);line-height:1;pointer-events:none}
+.hero-content{position:relative;z-index:1;max-width:700px;padding:90px 0}
+.eyebrow{color:var(--gold2);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.05;margin:18px 0 22px;letter-spacing:-2px}h1 span{color:var(--gold)}
+.lead{max-width:590px;color:#c4c0b8;font-size:18px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-block;padding:13px 22px;border:1px solid var(--gold);font-size:13px;font-weight:700;letter-spacing:.5px}.primary{background:var(--gold);color:#17130c}.btn:hover{background:var(--gold2);color:#17130c}
+section{padding:86px 0}.section-head{max-width:650px;margin-bottom:38px}.section-head h2{font-size:clamp(30px,4vw,43px);line-height:1.15;margin:10px 0}.section-head p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--panel);border:1px solid var(--line);padding:27px;min-height:210px}.number{color:var(--gold);font-size:12px;letter-spacing:2px}.card h3{margin:18px 0 8px;font-size:19px}.card p{color:var(--muted);font-size:14px;margin:0}
+.about{background:#111112;border-top:1px solid #24211b;border-bottom:1px solid #24211b}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-panel{padding:35px;border:1px solid var(--line);background:linear-gradient(145deg,#1b1914,#111112)}.about-panel strong{display:block;color:var(--gold2);font-size:24px;margin-bottom:10px}.about p{color:var(--muted)}
+.values{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.values span{border:1px solid var(--line);padding:8px 12px;color:#ddd;font-size:12px}
+.contact{background:radial-gradient(ellipse at 80% 50%,rgba(201,164,92,.09),transparent 45%)}.contact-box{border:1px solid var(--line);background:var(--panel);padding:35px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+footer{border-top:1px solid var(--line);padding:27px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:#111;padding:20px 4%;flex-direction:column;gap:16px;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.grid{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr;gap:25px}.contact-box{align-items:flex-start;flex-direction:column}.hero{min-height:540px}.hero-content{padding:75px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#inicio"><span class="mark">PF</span><span>PF MULTIFORCE<small>GROUP</small></span></a>
+  <button class="menu" aria-label="Abrir menu" onclick="document.querySelector('nav').classList.toggle('open')">MENU</button>
+  <nav><a href="#inicio">Início</a><a href="#sobre">Sobre nós</a><a href="#servicos">Áreas de atuação</a><a href="#contactos">Contactos</a></nav>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap"><div class="hero-content">
+  <div class="eyebrow">Comércio e Prestação de Serviços</div>
+  <h1>Excelência em cada <span>solução.</span></h1>
+  <p class="lead">A PF Multiforce Group trabalha para aproximar pessoas, produtos e serviços, com compromisso, profissionalismo e foco em relações de confiança.</p>
+  <div class="actions"><a class="btn primary" href="#servicos">Conheça as nossas áreas</a><a class="btn" href="#contactos">Fale connosco</a></div>
+</div></div></section>
+<section id="sobre"><div class="wrap about-grid">
+  <div class="section-head"><div class="eyebrow">Quem somos</div><h2>Uma empresa orientada para oportunidades.</h2><p>A PF Multiforce Group é uma empresa dedicada ao comércio e à prestação de serviços. Procuramos construir relações duradouras através de uma atuação responsável, organizada e profissional.</p><p>O nosso compromisso é compreender as necessidades dos clientes e apresentar soluções adequadas, com transparência e atenção à qualidade.</p></div>
+  <div class="about-panel"><strong>PF MULTIFORCE GROUP</strong><p>Comércio e Prestação de Serviços</p><div class="values"><span>Profissionalismo</span><span>Confiança</span><span>Compromisso</span><span>Qualidade</span></div></div>
+</div></section>
+<section id="servicos"><div class="wrap"><div class="section-head"><div class="eyebrow">O que fazemos</div><h2>Áreas de atuação</h2><p>Uma estrutura preparada para desenvolver diferentes oportunidades comerciais e responder às necessidades dos clientes.</p></div>
+  <div class="grid">
+    <article class="card"><div class="number">01 / COMÉRCIO</div><h3>Comércio de produtos</h3><p>Apresentação e comercialização de produtos, com atenção às necessidades do mercado e dos clientes.</p></article>
+    <article class="card"><div class="number">02 / SERVIÇOS</div><h3>Prestação de serviços</h3><p>Serviços orientados para apoiar pessoas e organizações, com profissionalismo e sentido de responsabilidade.</p></article>
+    <article class="card"><div class="number">03 / PARCERIAS</div><h3>Oportunidades e parcerias</h3><p>Valorização de relações comerciais e colaboração com clientes, fornecedores e parceiros.</p></article>
+  </div>
+</div></section>
+<section class="about"><div class="wrap about-grid">
+  <div class="section-head"><div class="eyebrow">A nossa abordagem</div><h2>Relações construídas com confiança.</h2><p>Valorizamos a comunicação clara, o respeito pelos compromissos e a procura contínua de melhores soluções.</p></div>
+  <div><div class="card"><div class="number">MISSÃO</div><h3>Criar valor</h3><p>Desenvolver atividades comerciais e serviços que respondam às necessidades dos nossos clientes.</p></div><div style="height:14px"></div><div class="card"><div class="number">VISÃO</div><h3>Crescer com consistência</h3><p>Consolidar uma empresa reconhecida pela confiança, seriedade e qualidade da sua atuação.</p></div></div>
+</div></section>
+<section class="contact" id="contactos"><div class="wrap"><div class="contact-box"><div><div class="eyebrow">Entre em contacto</div><h2 style="margin:8px 0">Vamos conversar?</h2><p style="color:var(--muted);margin:0">Entre em contacto com a PF Multiforce Group para informações, propostas ou parcerias.</p></div><a class="btn primary" href="mailto:contacto@pfmultiforce.com">Enviar e-mail</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> PF Multiforce Group. Todos os direitos reservados.</span><span>Comércio e Prestação de Serviços</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')))</script>
+</body></html>
